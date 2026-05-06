@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+# Local lead exports and audit artifacts
+lead_outputs/
+analysis_output/
+
+# Local images and screenshots
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Secrets and local environment
+.env
+.venv/
+venv/
